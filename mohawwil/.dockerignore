@@ -1,0 +1,17 @@
+.env
+.env.*
+.git
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite*
+*.log
+data/
+tmp/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tests/
